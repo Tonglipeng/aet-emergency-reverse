@@ -1,0 +1,20 @@
+idf_component_register(
+    SRCS 
+        "main.c"
+        "perception/rear_perception.c"
+        "perception/radar_driver.c"
+        "perception/ultrasonic_driver.c"
+        "planning/reverse_path_planner.c"
+        "decision/aet_decision_controller.c"
+        "control/can_communication.c"
+        "control/parameter_optimizer.c"
+        "control/vehicle_actuator.c"
+        "test/test_scenarios.c"
+    INCLUDE_DIRS 
+        "../include"
+    REQUIRES
+        driver
+        esp_timer
+        freertos
+        log
+)
